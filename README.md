@@ -36,4 +36,4 @@ Fixed-scope AI diagnostics and measured POCs for health & pharma software teams 
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/adelamare) · [Malt](https://www.malt.fr/profile/antoinedelamare) · [Book a quick call](https://calendly.com/antoine-delamare/quick-call/) · [Portfolio](https://blockchain-cie.com) · [X](https://x.com/adelamare_dev)
+[LinkedIn](https://linkedin.com/in/adelamare) · [Malt](https://www.malt.fr/profile/antoinedelamare) · [Book a quick call](https://calendly.com/antoine-delamare/quick-call/) · [X](https://x.com/adelamare_dev)
