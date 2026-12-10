@@ -6,9 +6,9 @@ How I work: the model orchestrates, the code serves the figures, a human approve
 
 ## Featured
 
-### 1. Pharma-shortage — private, case study in preparation
+### 1. [Pharma Shortage Agents — public case study](https://github.com/adelamare-dev/pharma-shortage-agents)
 
-Agentic workflow for drug-shortage handling: versioned BDPM → European Pharmacopoeia substance–monograph mapping with human validation. Pharmaceutical domain knowledge applied to data engineering — the problem a generalist can't spec without a translator. Mapping benchmark in preparation.
+Agentic workflow for drug-shortage handling: shortage signals diffed from dated BDPM snapshots and prioritized in code, a supervisor and sub-agent planning a prescriber note the pharmacist approves. Alternatives are same-substance only — anything else escalates. Each CIS or CIP13 in the note shows its provenance on hover ("from <tool> · BDPM <date>"); four pinned real-BDPM cases run end to end in live e2e. Evaluation protocol announced ahead of measurement (mapping precision/recall, abstentions, pharmacist corrections). Demo, not for clinical use.
 
 ### 2. [OCTAVE — ESA Space Solutions feasibility study](https://github.com/adelamare-dev/octave-esa-study)
 
@@ -32,7 +32,7 @@ Fixed-scope AI diagnostics and measured POCs for health & pharma software teams 
 
 ## Stack
 
-`TypeScript` `Next.js` `React` `Node.js` · `Python` `FastAPI` `LangGraph` `deepagents` `CopilotKit` `AG-UI` · `Mistral` `Claude API` `OpenAI API` · `PostgreSQL` `Docker` · `Solidity` `Hardhat` `Chainlink` `Viem` `Wagmi` (secondary — traceability, RS5000-certified)
+`TypeScript` `Next.js` `React` `Node.js` · `Python` `FastAPI` `LangGraph` `deepagents` `CopilotKit` `AG-UI` · `Mistral` `Claude API` `OpenAI API` · `PostgreSQL` `Docker` `Playwright` · `Solidity` `Hardhat` `Chainlink` `Viem` `Wagmi` (secondary — traceability, RS5000-certified)
 
 ## Contact
 
